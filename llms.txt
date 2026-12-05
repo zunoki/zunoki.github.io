@@ -18,6 +18,10 @@ The name "Zunoki" refers to this company. Zunoki apps published by the developer
 - [Company page (this site)](https://zunoki.github.io/)
 - [Full text of this page in Markdown](https://zunoki.github.io/index.md)
 
+## Video
+
+- [Zunoki Agentic Workforce now has a calling agent, built for global markets](https://www.youtube.com/watch?v=kEWQZyVuK84) (YouTube, Zunoki Technologies Private Limited)
+
 ## Markets and languages
 
 Built for businesses in India, the United States, the Middle East (UAE, Saudi Arabia, Qatar), Africa (Nigeria, Senegal, Kenya), Asia-Pacific (Singapore, Indonesia, Australia) and Europe (France, Spain, Germany, UK). Languages: English, Hindi, Hinglish, Arabic, French, Spanish, German, Tamil, Telugu, Kannada, Malayalam, Marathi.
