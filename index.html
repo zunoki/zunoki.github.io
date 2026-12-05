@@ -1,30 +1,188 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zunoki Technologies: Zunoki agentic workers and Zunoki apps</title>
-<meta name="description" content="Zunoki Technologies builds agentic workers that see, speak and act. Zunoki apps on Google Play: Zunoki: Agentic Showroom and Zunoki: Utility Agent. Official site www.zunoki.com.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zunoki Technologies: Agentic workers for the real world | Zunoki apps on Google Play</title>
+<meta name="description" content="Zunoki Technologies builds agentic workers that see, speak and act, for businesses in India, the Middle East, Africa, Asia-Pacific, Europe and the Americas. Zunoki: Agentic Showroom and Zunoki: Utility Agent on Google Play. Member of NVIDIA Inception.">
 <link rel="canonical" href="https://zunoki.github.io/">
-<meta property="og:title" content="Zunoki Technologies"><meta property="og:url" content="https://zunoki.github.io/">
-<meta property="og:description" content="Agentic workers that see, speak and act. Official site www.zunoki.com.">
+<link rel="icon" href="img/zunoki-header-logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zunoki Technologies: Agentic workers for the real world">
+<meta property="og:description" content="Agents that see, speak and act, in the customer's own language. Zunoki apps on Google Play. Member of NVIDIA Inception.">
+<meta property="og:url" content="https://zunoki.github.io/">
+<meta property="og:image" content="https://zunoki.github.io/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://www.zunoki.com/#org","name":"Zunoki Technologies","alternateName":"Zunoki","url":"https://www.zunoki.com",
- "sameAs":["https://github.com/zunoki","https://zunoki.github.io/","https://utility.zunoki.com","https://showroom.zunoki.com"]},
+ "logo":"https://zunoki.github.io/img/zunoki-header-logo.png",
+ "sameAs":["https://github.com/zunoki","https://zunoki.github.io/","https://showroom.zunoki.com","https://utility.zunoki.com","https://play.google.com/store/apps/developer?id=Zunoki+Technologies"]},
+{"@type":"WebSite","url":"https://zunoki.github.io/","name":"Zunoki Technologies","publisher":{"@id":"https://www.zunoki.com/#org"}},
 {"@type":"MobileApplication","name":"Zunoki: Agentic Showroom","operatingSystem":"Android","applicationCategory":"BusinessApplication",
- "url":"https://play.google.com/store/apps/details?id=com.zunoki.showroom","publisher":{"@id":"https://www.zunoki.com/#org"}},
+ "url":"https://play.google.com/store/apps/details?id=com.zunoki.showroom","image":"https://zunoki.github.io/img/zunoki-agentic-showroom.png",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://www.zunoki.com/#org"}},
 {"@type":"MobileApplication","name":"Zunoki: Utility Agent","operatingSystem":"Android","applicationCategory":"BusinessApplication",
- "url":"https://play.google.com/store/apps/details?id=com.zunoki.utilityagent","publisher":{"@id":"https://www.zunoki.com/#org"}}]}
+ "url":"https://play.google.com/store/apps/details?id=com.zunoki.utilityagent","image":"https://zunoki.github.io/img/zunoki-utility-agent.png",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://www.zunoki.com/#org"}}]}
 </script>
-<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;color:#111}a{color:#0b57d0}h2{margin-top:2em}</style>
-</head><body>
-<h1>Zunoki Technologies</h1>
-<p>Zunoki builds agentic workers: software agents that see, speak and act for a business, running on the infrastructure the business chooses.</p>
-<p>Official website: <a href="https://www.zunoki.com">www.zunoki.com</a></p>
-<h2>Zunoki apps on Google Play</h2>
-<ul>
-<li><a href="https://play.google.com/store/apps/details?id=com.zunoki.showroom">Zunoki: Agentic Showroom</a>: place a product at full size in the customer's own room and let it answer questions. <a href="https://showroom.zunoki.com">showroom.zunoki.com</a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.zunoki.utilityagent">Zunoki: Utility Agent</a>: a multilingual agentic worker for utility customer service. <a href="https://utility.zunoki.com">utility.zunoki.com</a></li>
-</ul>
-<h2>Links</h2>
-<ul><li><a href="https://www.zunoki.com/about">About Zunoki</a></li><li><a href="https://www.zunoki.com/apps">All Zunoki apps</a></li><li><a href="https://www.zunoki.com/contact">Contact</a></li></ul>
-</body></html>
+<style>
+:root{--ground:#0A0B0A;--raise:#131614;--card:#171B19;--rule:#242926;--text:#F2EFE9;--soft:#9AA29B;--faint:#666E68;--live:#3DD16C;--amber:#C9A227;
+--display:"Fraunces",Georgia,serif;--body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--gut:clamp(1.25rem,5vw,3.5rem)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--gut)}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:.6875rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:1rem}
+.eyebrow::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-right:.6em;vertical-align:middle}
+header{position:sticky;top:0;z-index:5;background:rgba(10,11,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:1rem}
+header img.logo{height:30px;width:auto}
+nav a{font-family:var(--mono);font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-decoration:none;margin-left:1.5rem}
+nav a:hover{color:var(--text)}
+.hero{padding:clamp(4rem,10vw,8rem) 0 clamp(3rem,6vw,5rem);border-bottom:1px solid var(--rule)}
+h1{font-family:var(--display);font-weight:300;font-size:clamp(2.6rem,6.5vw,5rem);line-height:1.04;letter-spacing:-.02em;margin:0 0 1.5rem;max-width:14ch}
+h1 em{font-style:italic;color:var(--live)}
+.lede{color:var(--soft);font-size:1.2rem;max-width:44rem;margin:0 0 2.5rem}
+.badges{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.badges img{height:48px;width:auto;display:block}
+.chip{font-family:var(--mono);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--rule);border-radius:999px;padding:.55rem 1rem;color:var(--soft);text-decoration:none}
+section{padding:clamp(3.5rem,8vw,6rem) 0;border-bottom:1px solid var(--rule)}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(1.8rem,4vw,2.75rem);line-height:1.1;letter-spacing:-.01em;margin:0 0 1rem;max-width:22ch}
+.sub{color:var(--soft);max-width:42rem;margin:0 0 2.5rem}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.app{background:var(--card);border:1px solid var(--rule);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.app img.shot{width:100%;aspect-ratio:1024/500;object-fit:cover;display:block;border-bottom:1px solid var(--rule)}
+.app .body{padding:1.5rem;display:flex;flex-direction:column;gap:.75rem;flex:1}
+.tag{font-family:var(--mono);font-size:.5625rem;letter-spacing:.16em;text-transform:uppercase;color:var(--live)}
+.app h3{font-family:var(--display);font-weight:600;font-size:1.35rem;margin:0}
+.app p{color:var(--soft);margin:0;flex:1}
+.app .row{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.5rem}
+.app .row img{height:44px;width:auto}
+.addr{font-family:var(--mono);font-size:.75rem;color:var(--faint);text-decoration:none}
+.addr:hover{color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.cell{background:var(--raise);padding:1.5rem}
+.cell b{display:block;font-family:var(--display);font-weight:600;font-size:1.1rem;margin-bottom:.35rem}
+.cell span{color:var(--soft);font-size:.95rem}
+.cell .k{display:block;font-family:var(--mono);font-size:.5625rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin-bottom:.6rem}
+.langs{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+.langs span{font-family:var(--mono);font-size:.6875rem;letter-spacing:.08em;border:1px solid var(--rule);border-radius:999px;padding:.4rem .85rem;color:var(--soft)}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.card img{width:100%;display:block;border-bottom:1px solid var(--rule)}
+.card .body{padding:1.5rem}
+.card h3{font-family:var(--display);font-weight:600;font-size:1.25rem;margin:.25rem 0 .5rem}
+.card p{color:var(--soft);margin:0}
+.event{display:flex;flex-direction:column;justify-content:center;min-height:100%;padding:2rem;background:linear-gradient(160deg,#171B19 0%,#1d2420 100%)}
+.event .big{font-family:var(--display);font-weight:300;font-size:clamp(2.2rem,4vw,3rem);line-height:1;margin:.5rem 0 1rem}
+.event .big em{color:var(--amber);font-style:italic}
+footer{padding:3rem 0 4rem;color:var(--faint);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between;align-items:center}
+footer a{color:var(--soft);text-decoration:none;margin-right:1.25rem}
+footer img{height:24px;width:auto}
+@media(max-width:640px){nav{display:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a href="https://www.zunoki.com"><img class="logo" src="img/zunoki-header-logo.png" alt="Zunoki"></a>
+  <nav><a href="#apps">Apps</a><a href="#markets">Global markets</a><a href="#news">News</a><a href="https://www.zunoki.com">zunoki.com</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="eyebrow">Zunoki Technologies</span>
+  <h1>Agentic workers for the <em>real world.</em></h1>
+  <p class="lede">Agents that see, speak and act for a business, in the customer's own language, running on the appliance in your building, in your own rack, or in a cloud region you choose. Send the agent, not the data.</p>
+  <div class="badges">
+    <a href="https://play.google.com/store/apps/developer?id=Zunoki+Technologies" rel="noopener" title="Zunoki apps on Google Play"><img src="img/gplay.png" alt="Get Zunoki apps on Google Play"></a>
+    <a href="https://www.nvidia.com/en-us/startups/" rel="noopener" target="_blank"><img src="img/nvidia-inception-badge.png" alt="Member of NVIDIA Inception" style="height:34px"></a>
+    <a class="chip" href="https://www.zunoki.com">Visit zunoki.com</a>
+  </div>
+</div></div>
+
+<section id="apps"><div class="wrap">
+  <span class="eyebrow">On Google Play</span>
+  <h2>Hire an agentic worker today.</h2>
+  <p class="sub">Each Zunoki app is one worker, trained for one job. Free to download on Android.</p>
+  <div class="apps">
+    <article class="app">
+      <img class="shot" src="img/zunoki-agentic-showroom.png" alt="Zunoki: Agentic Showroom app">
+      <div class="body">
+        <span class="tag">Worker · Retail and showrooms</span>
+        <h3>Zunoki: Agentic Showroom</h3>
+        <p>Place your product at full size in the customer's own room, in mixed reality, and let it answer for itself: will it fit, what does it cost, how does it work. In English, Hindi, Arabic, French, Spanish and German.</p>
+        <div class="row">
+          <a href="https://play.google.com/store/apps/details?id=com.zunoki.showroom" rel="noopener"><img src="img/gplay.png" alt="Get Zunoki: Agentic Showroom on Google Play"></a>
+          <a class="addr" href="https://showroom.zunoki.com">showroom.zunoki.com</a>
+        </div>
+      </div>
+    </article>
+    <article class="app">
+      <img class="shot" src="img/zunoki-utility-agent.png" alt="Zunoki: Utility Agent app">
+      <div class="body">
+        <span class="tag">Worker · Utilities and billing</span>
+        <h3>Zunoki: Utility Agent</h3>
+        <p>Multilingual customer service for utilities: reads the customer's statement, checks every figure, and explains each charge in their own language, by text or voice.</p>
+        <div class="row">
+          <a href="https://play.google.com/store/apps/details?id=com.zunoki.utilityagent" rel="noopener"><img src="img/gplay.png" alt="Get Zunoki: Utility Agent on Google Play"></a>
+          <a class="addr" href="https://utility.zunoki.com">utility.zunoki.com</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section id="markets"><div class="wrap">
+  <span class="eyebrow">Global markets</span>
+  <h2>Built for businesses everywhere, in their customers' languages.</h2>
+  <p class="sub">Zunoki workers run where the records live: on site, in your own rack, or in a cloud region inside your jurisdiction. That is what lets one product serve very different markets.</p>
+  <div class="grid">
+    <div class="cell"><span class="k">South Asia</span><b>India</b><span>Hindi, English and Hinglish first; Tamil, Telugu, Kannada, Malayalam and Marathi.</span></div>
+    <div class="cell"><span class="k">North America</span><b>United States</b><span>English and Spanish, for retail, utilities and service lines.</span></div>
+    <div class="cell"><span class="k">Middle East</span><b>UAE · Saudi Arabia · Qatar</b><span>Arabic and English, with data kept in-country.</span></div>
+    <div class="cell"><span class="k">Africa</span><b>Nigeria · Senegal · Kenya</b><span>English and French, built for mobile-first customers.</span></div>
+    <div class="cell"><span class="k">Asia-Pacific</span><b>Singapore · Indonesia · Australia</b><span>Regional deployments under local data rules.</span></div>
+    <div class="cell"><span class="k">Europe</span><b>France · Spain · Germany · UK</b><span>French, Spanish, German and English, inside the EU boundary.</span></div>
+  </div>
+  <div class="langs">
+    <span>English</span><span>हिन्दी</span><span>Hinglish</span><span>العربية</span><span>Français</span><span>Español</span><span>Deutsch</span><span>தமிழ்</span><span>తెలుగు</span><span>ಕನ್ನಡ</span><span>മലയാളം</span><span>मराठी</span>
+  </div>
+</div></section>
+
+<section id="news"><div class="wrap">
+  <span class="eyebrow">News</span>
+  <h2>Recognition in the United States.</h2>
+  <div class="news">
+    <article class="card">
+      <img src="img/nvidia-inception-milestone.jpg" alt="Zunoki joins the NVIDIA Inception program">
+      <div class="body">
+        <span class="tag">October 2026</span>
+        <h3>Zunoki joins the NVIDIA Inception program.</h3>
+        <p>Zunoki Technologies was accepted into NVIDIA Inception, the program for startups building with AI and accelerated computing.</p>
+      </div>
+    </article>
+    <article class="card event">
+      <span class="tag">Las Vegas, United States</span>
+      <div class="big">Invited to <em>AWS re:Invent</em> 2026</div>
+      <p style="color:var(--soft);margin:0">Zunoki Technologies was invited to AWS re:Invent in Las Vegas, the annual cloud conference, to meet enterprise teams building with agentic AI.</p>
+    </article>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>
+    <a href="https://www.zunoki.com">www.zunoki.com</a>
+    <a href="https://www.zunoki.com/about">About</a>
+    <a href="https://www.zunoki.com/apps">Apps</a>
+    <a href="https://www.zunoki.com/contact">Contact</a>
+    <a href="https://www.zunoki.com/privacy">Privacy</a>
+  </div>
+  <div>© 2026 Zunoki Technologies</div>
+</div></footer>
+
+</body>
+</html>
