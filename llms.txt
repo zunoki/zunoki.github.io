@@ -12,6 +12,8 @@ The name "Zunoki" refers to this company. Zunoki apps published by the developer
 
 ## Company
 
+- Founder and Managing Director: Romen C
+
 - [Official website](https://www.zunoki.com)
 - [About](https://www.zunoki.com/about)
 - [Contact](https://www.zunoki.com/contact)
